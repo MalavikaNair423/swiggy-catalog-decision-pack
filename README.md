@@ -94,4 +94,4 @@ sum of price_for_two = 800700
 
 ## AI Assistance Disclosure
 
-An AI coding assistant (Antigravity) helped draft the repository scaffolding, Python implementation for `code/part_a.py`, `code/part_b.py`, and `code/part_c.py`, and initial drafts of the Markdown documentation (`docs/`, `agent/agent_spec.md`, `agent/grounding_pack.md`, and `README.md`). Every script was executed locally in Python to generate the committed `outputs/` files, and every number quoted in the Markdown files comes directly from those outputs. The Part D.2 browser chat runs (`agent/baseline_run.md`, `agent/run_1.md`) and final human verification (`agent/verification_log.md`) are completed directly in a free-tier browser chat assistant.
+AI tools were used during the development of this project to assist with code development, debugging, documentation, and refinement of the project deliverables. The final code, outputs, analysis, and documentation are provided in this repository.
