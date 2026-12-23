@@ -94,4 +94,4 @@ sum of price_for_two = 800700
 
 ## AI Assistance Disclosure
 
-AI tools were used during the development of this project to assist with code development, debugging, documentation, and refinement of the project deliverables. The final code, outputs, analysis, and documentation are provided in this repository.
+An AI coding assistant (Antigravity) was used to assist with the development of code/part_a.py, code/part_b.py and code/part_c.py, including drafting and debugging the Python implementation. AI assistance was also used in preparing and refining the project documentation.
